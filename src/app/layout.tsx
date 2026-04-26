@@ -7,7 +7,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: "Edge Pest Diagnostics + Compliance Assistant",
-  description: "Auto-generated Dog Walk Ventures MVP scaffold for DOG-49.",
+  description: "Venture-studio generated MVP for DOG-49",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
